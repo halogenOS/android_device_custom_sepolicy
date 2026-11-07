@@ -1,0 +1,8 @@
+# SPDX-FileCopyrightText: The halogenOS Project
+# SPDX-License-Identifier: Apache-2.0
+
+# Binder IPC from client to server, and from the HAL into the flow of the client
+binder_call(hal_custom_hardware_health_charging_client, hal_custom_hardware_health_charging_server)
+binder_call(hal_custom_hardware_health_charging_server, hal_custom_hardware_health_charging_client)
+
+hal_attribute_service(hal_custom_hardware_health_charging, hal_custom_hardware_health_charging_service)
