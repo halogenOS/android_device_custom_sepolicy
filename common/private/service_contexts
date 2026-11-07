@@ -1,4 +1,4 @@
 # SPDX-FileCopyrightText: The halogenOS Project
 # SPDX-License-Identifier: Apache-2.0
 
-custom.system.service.charging            u:object_r:custom_charging_control_service:s0
+custom.health.charging.IChargingControlManager u:object_r:custom_charging_control_service:s0
