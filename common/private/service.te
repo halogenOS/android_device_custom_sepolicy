@@ -2,3 +2,4 @@
 # SPDX-License-Identifier: Apache-2.0
 
 type custom_charging_control_service, system_api_service, system_server_service, service_manager_type;
+type custom_font_selection_service, system_api_service, system_server_service, service_manager_type;
